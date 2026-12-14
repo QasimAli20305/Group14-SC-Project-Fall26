@@ -9,3 +9,5 @@ build
 
 # LSP
 bin/
+
+.env

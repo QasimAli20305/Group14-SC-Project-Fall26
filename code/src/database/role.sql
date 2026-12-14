@@ -1,0 +1,6 @@
+CREATE TABLE role (
+    role_id INT AUTO_INCREMENT PRIMARY KEY,
+    name    VARCHAR(50) NOT NULL UNIQUE
+);
+
+INSERT INTO role (name) VALUES ('ORGANIZER'), ('MEMBER');

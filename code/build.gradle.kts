@@ -18,6 +18,8 @@ javafx {
 }
 
 dependencies {
+    implementation("io.github.cdimascio:dotenv-java:3.0.0")
+    implementation("com.mysql:mysql-connector-j:26.10.0")
 }
 
 // Apply a specific Java toolchain to ease working on different environments.
@@ -29,5 +31,5 @@ java {
 
 application {
     // Define the main class for the application.
-    mainClass = "App"
+    mainClass = "app.App"
 }

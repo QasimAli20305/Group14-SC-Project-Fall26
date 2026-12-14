@@ -1,0 +1,263 @@
+/* ==================================== Shared ====================================== */
+
+.screen {
+    -fx-background-color: linear-gradient(to bottom right, #f4f7f5, #e9f1ec);
+    -fx-padding: 32px;
+}
+
+.form-card {
+    -fx-padding: 32px;
+}
+
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-border-width: 1px;
+    -fx-border-color: rgba(11, 44, 32, 0.1);
+    -fx-effect: dropshadow(gaussian, rgba(3, 33, 30, 0.1), 24, 0, 0, 8);
+}
+
+.form-heading {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #173c2b;
+}
+
+.subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #718078;
+    -fx-padding: 0 0 12px 0;
+}
+
+.field-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #355244;
+}
+
+.field {
+    -fx-pref-height: 40px;
+    -fx-background-color: #f7faf8;
+    -fx-background-insets: 0;
+    -fx-border-color: #dce7df;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 0 12px;
+    -fx-font-size: 14px;
+    -fx-text-fill: #173c2b;
+    -fx-prompt-text-fill: #97a69d;
+}
+
+.field:focused {
+    -fx-border-color: #16835d;
+    -fx-background-color: white;
+    -fx-effect: dropshadow(gaussian, rgba(22, 131, 93, 0.18), 8, 0, 0, 0);
+}
+
+.field.text-area {
+    -fx-pref-height: 110px;
+    -fx-padding: 8px 12px;
+    -fx-control-inner-background: #f7faf8;
+}
+
+.field.text-area .content {
+    -fx-background-color: transparent;
+}
+
+.field.text-area:focused {
+    -fx-control-inner-background: white;
+}
+
+.btn-primary {
+    -fx-pref-height: 40px;
+    -fx-max-width: infinity;
+    -fx-padding: 0 20px;
+    -fx-background-color: #16835d;
+    -fx-background-radius: 10px;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #116b4c;
+}
+
+.btn-primary:pressed {
+    -fx-background-color: #0d5940;
+}
+
+.link-text {
+    -fx-text-fill: #16835d;
+    -fx-cursor: hand;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-underline: true;
+    -fx-padding: 12px 0 0 0;
+}
+
+.link-text:hover {
+    -fx-text-fill: #116b4c;
+}
+
+.response-text {
+    -fx-text-fill: #5c6f65;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 8px 0;
+}
+
+.response-text.error {
+    -fx-text-fill: #d32f2f;
+}
+
+.response-text.success {
+    -fx-text-fill: #16835d;
+}
+
+.form-checkbox {
+    -fx-text-fill: #355244;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+
+.form-checkbox .box {
+    -fx-background-color: #f7faf8;
+    -fx-border-color: #dce7df;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+
+.form-checkbox:selected .box {
+    -fx-background-color: #16835d;
+    -fx-border-color: #16835d;
+}
+
+.form-checkbox:selected .mark {
+    -fx-background-color: white;
+}
+
+/* ==================================== Home screen ====================================== */
+
+.home-screen {
+    -fx-background-image: url("/images/misty-island-waterfall.png");
+    -fx-background-size: cover;
+    -fx-background-position: 0% center;
+    -fx-background-repeat: no-repeat;
+}
+
+.home-screen .heading {
+    -fx-font-size: 60px;
+    -fx-font-weight: 800;
+}
+
+.home-screen .heading1 {
+    -fx-text-fill: rgb(15, 107, 66);
+}
+
+.home-screen .heading2 {
+    -fx-text-fill: rgb(10, 63, 39);
+}
+
+.home-screen .description {
+    -fx-font-size: 16px;
+    -fx-font-weight: 500;
+    -fx-text-fill: rgb(3, 27, 16);
+}
+
+.home-screen .btn {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 12px 24px;
+    -fx-background-radius: 24px;
+    -fx-cursor: hand;
+}
+
+.home-screen .btn:hover {
+    -fx-opacity: 0.88;
+}
+
+.home-screen .signup-btn {
+    -fx-background-color: rgb(22, 99, 77);
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(22, 99, 77, 0.25), 14, 0, 0, 4);
+}
+
+.home-screen .signup-btn:hover {
+    -fx-background-color: #116b4c;
+}
+
+.home-screen .signin-btn {
+    -fx-background-color: rgba(20, 138, 108, 0.12);
+    -fx-border-color: rgba(22, 99, 77, 0.28);
+    -fx-border-radius: 24px;
+    -fx-border-width: 1px;
+    -fx-text-fill: rgb(6, 61, 27);
+}
+
+.home-screen .signin-btn:hover {
+    -fx-background-color: rgba(20, 138, 108, 0.18);
+}
+
+/* ==================================== Form ====================================== */
+
+.create-form-screen {
+    -fx-padding: 24px 32px;
+}
+
+/* ==================================== Dashboard ====================================== */
+
+.dashboard-screen {
+    -fx-background-color: linear-gradient(to bottom right, #f4f7f5, #e9f1ec);
+}
+
+.dashboard-content {
+    -fx-padding: 32px 36px;
+}
+
+.page-heading {
+    -fx-font-size: 24px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #173c2b;
+}
+
+/* ==================================== Sidebar ====================================== */
+
+.sidebar {
+    -fx-background-color: #03211e;
+    -fx-padding: 16px;
+}
+
+.sidebar .logo-text {
+    -fx-text-fill: white;
+    -fx-font-size: 17px;
+    -fx-font-weight: 800;
+    -fx-padding: 0 0 24px 0;
+}
+
+.sidebar .button {
+    -fx-max-width: infinity;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-border-width: 1px;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-padding: 10px 14px;
+    -fx-text-fill: #dbdbdb;
+    -fx-alignment: center-left;
+    -fx-font-size: 13.5px;
+    -fx-font-weight: 600;
+    -fx-cursor: hand;
+}
+
+.sidebar .button:hover {
+    -fx-background-color: #063833;
+}
+
+.sidebar .button.active {
+    -fx-background-color: #0b3d36;
+    -fx-border-color: #1c6b5f;
+    -fx-text-fill: white;
+}
