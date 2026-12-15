@@ -1,0 +1,427 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Logical Schema" id="d1">
+    <mxGraphModel dx="1777" dy="959" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e_Role" parent="1" style="swimlane;fontStyle=1;startSize=26;fillColor=#f0f0f0;strokeColor=#555555;html=1;collapsible=0;swimlaneFillColor=#ffffff;" value="Role" vertex="1">
+          <mxGeometry height="66" width="230" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Role.role_id" parent="e_Role" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontStyle=1;fillColor=#fff2cc;" value="role_id  : PK" vertex="1">
+          <mxGeometry height="20" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Role.name" parent="e_Role" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="name" vertex="1">
+          <mxGeometry height="20" width="230" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="e_Location" parent="1" style="swimlane;fontStyle=1;startSize=26;fillColor=#f0f0f0;strokeColor=#555555;html=1;collapsible=0;swimlaneFillColor=#ffffff;" value="Location" vertex="1">
+          <mxGeometry height="166" width="230" x="40" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Location.location_id" parent="e_Location" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontStyle=1;fillColor=#fff2cc;" value="location_id  : PK" vertex="1">
+          <mxGeometry height="20" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Location.city" parent="e_Location" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="city" vertex="1">
+          <mxGeometry height="20" width="230" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="Location.neighborhood" parent="e_Location" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="neighborhood" vertex="1">
+          <mxGeometry height="20" width="230" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="Location.province" parent="e_Location" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="province" vertex="1">
+          <mxGeometry height="20" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="Location.postal_code" parent="e_Location" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="postal_code" vertex="1">
+          <mxGeometry height="20" width="230" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="Location.latitude" parent="e_Location" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="latitude" vertex="1">
+          <mxGeometry height="20" width="230" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="Location.longitude" parent="e_Location" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="longitude" vertex="1">
+          <mxGeometry height="20" width="230" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="e_User" parent="1" style="swimlane;fontStyle=1;startSize=26;fillColor=#f0f0f0;strokeColor=#555555;html=1;collapsible=0;swimlaneFillColor=#ffffff;" value="User" vertex="1">
+          <mxGeometry height="206" width="230" x="320" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="User.user_id" parent="e_User" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontStyle=1;fillColor=#fff2cc;" value="user_id  : PK" vertex="1">
+          <mxGeometry height="20" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="User.location_id" parent="e_User" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="location_id  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="User.full_name" parent="e_User" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="full_name" vertex="1">
+          <mxGeometry height="20" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="User.email" parent="e_User" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="email" vertex="1">
+          <mxGeometry height="20" width="230" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="User.password_hash" parent="e_User" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="password_hash" vertex="1">
+          <mxGeometry height="20" width="230" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="User.phone" parent="e_User" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="phone" vertex="1">
+          <mxGeometry height="20" width="230" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="User.status" parent="e_User" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="status" vertex="1">
+          <mxGeometry height="20" width="230" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="User.created_at" parent="e_User" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="created_at" vertex="1">
+          <mxGeometry height="20" width="230" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="DRIHohlftaNpowfOGfOr-1" parent="e_User" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="is_admin" vertex="1">
+          <mxGeometry height="20" width="230" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="e_Area" parent="1" style="swimlane;fontStyle=1;startSize=26;fillColor=#f0f0f0;strokeColor=#555555;html=1;collapsible=0;swimlaneFillColor=#ffffff;" value="Area" vertex="1">
+          <mxGeometry height="166" width="230" x="320" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="Area.area_id" parent="e_Area" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontStyle=1;fillColor=#fff2cc;" value="area_id  : PK" vertex="1">
+          <mxGeometry height="20" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Area.location_id" parent="e_Area" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="location_id  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="Area.created_by" parent="e_Area" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="created_by  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="Area.name" parent="e_Area" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="name" vertex="1">
+          <mxGeometry height="20" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="Area.description" parent="e_Area" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="description" vertex="1">
+          <mxGeometry height="20" width="230" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="Area.status" parent="e_Area" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="status" vertex="1">
+          <mxGeometry height="20" width="230" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="Area.created_at" parent="e_Area" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="created_at" vertex="1">
+          <mxGeometry height="20" width="230" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="e_Membership" parent="1" style="swimlane;fontStyle=1;startSize=26;fillColor=#f0f0f0;strokeColor=#555555;html=1;collapsible=0;swimlaneFillColor=#ffffff;" value="Membership" vertex="1">
+          <mxGeometry height="146" width="230" x="40" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="Membership.membership_id" parent="e_Membership" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontStyle=1;fillColor=#fff2cc;" value="membership_id  : PK" vertex="1">
+          <mxGeometry height="20" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Membership.user_id" parent="e_Membership" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="user_id  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="Membership.area_id" parent="e_Membership" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="area_id  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="Membership.role_id" parent="e_Membership" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="role_id  : FK&amp;nbsp;" vertex="1">
+          <mxGeometry height="20" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="Membership.joined_at" parent="e_Membership" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="joined_at" vertex="1">
+          <mxGeometry height="20" width="230" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="Membership.status" parent="e_Membership" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="status" vertex="1">
+          <mxGeometry height="20" width="230" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ActivityType" parent="1" style="swimlane;fontStyle=1;startSize=26;fillColor=#f0f0f0;strokeColor=#555555;html=1;collapsible=0;swimlaneFillColor=#ffffff;" value="ActivityType" vertex="1">
+          <mxGeometry height="126" width="230" x="880" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ActivityType.type_id" parent="e_ActivityType" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontStyle=1;fillColor=#fff2cc;" value="type_id  : PK" vertex="1">
+          <mxGeometry height="20" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ActivityType.name" parent="e_ActivityType" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="name" vertex="1">
+          <mxGeometry height="20" width="230" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="ActivityType.description" parent="e_ActivityType" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="description" vertex="1">
+          <mxGeometry height="20" width="230" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="ActivityType.points" parent="e_ActivityType" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="points" vertex="1">
+          <mxGeometry height="20" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="ActivityType.is_active" parent="e_ActivityType" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="is_active" vertex="1">
+          <mxGeometry height="20" width="230" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ActivityTypeField" parent="1" style="swimlane;fontStyle=1;startSize=26;fillColor=#f0f0f0;strokeColor=#555555;html=1;collapsible=0;swimlaneFillColor=#ffffff;" value="ActivityTypeField" vertex="1">
+          <mxGeometry height="126" width="230" x="880" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="ActivityTypeField.field_id" parent="e_ActivityTypeField" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontStyle=1;fillColor=#fff2cc;" value="field_id  : PK" vertex="1">
+          <mxGeometry height="20" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ActivityTypeField.type_id" parent="e_ActivityTypeField" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="type_id  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="ActivityTypeField.field_name" parent="e_ActivityTypeField" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="field_name" vertex="1">
+          <mxGeometry height="20" width="230" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="ActivityTypeField.data_type" parent="e_ActivityTypeField" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="data_type" vertex="1">
+          <mxGeometry height="20" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="ActivityTypeField.is_required" parent="e_ActivityTypeField" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="is_required" vertex="1">
+          <mxGeometry height="20" width="230" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="e_Activity" parent="1" style="swimlane;fontStyle=1;startSize=26;fillColor=#f0f0f0;strokeColor=#555555;html=1;collapsible=0;swimlaneFillColor=#ffffff;" value="Activity" vertex="1">
+          <mxGeometry height="286" width="230" x="600" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Activity.activity_id" parent="e_Activity" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontStyle=1;fillColor=#fff2cc;" value="activity_id  : PK" vertex="1">
+          <mxGeometry height="20" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Activity.area_id" parent="e_Activity" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="area_id  : FK&amp;nbsp;" vertex="1">
+          <mxGeometry height="20" width="230" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="Activity.type_id" parent="e_Activity" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="type_id  : FK&amp;nbsp;" vertex="1">
+          <mxGeometry height="20" width="230" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="Activity.location_id" parent="e_Activity" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="location_id  : FK&amp;nbsp;" vertex="1">
+          <mxGeometry height="20" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="Activity.created_by" parent="e_Activity" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="created_by  : FK&amp;nbsp;" vertex="1">
+          <mxGeometry height="20" width="230" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="Activity.title" parent="e_Activity" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="title" vertex="1">
+          <mxGeometry height="20" width="230" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="Activity.description" parent="e_Activity" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="description" vertex="1">
+          <mxGeometry height="20" width="230" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="Activity.venue_detail" parent="e_Activity" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="venue_detail" vertex="1">
+          <mxGeometry height="20" width="230" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="Activity.start_time" parent="e_Activity" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="start_time" vertex="1">
+          <mxGeometry height="20" width="230" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="Activity.end_time" parent="e_Activity" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="end_time" vertex="1">
+          <mxGeometry height="20" width="230" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="Activity.status" parent="e_Activity" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="status" vertex="1">
+          <mxGeometry height="20" width="230" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="Activity.created_at" parent="e_Activity" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="created_at" vertex="1">
+          <mxGeometry height="20" width="230" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="Activity.updated_at" parent="e_Activity" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="updated_at" vertex="1">
+          <mxGeometry height="20" width="230" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ActivityFieldValue" parent="1" style="swimlane;fontStyle=1;startSize=26;fillColor=#f0f0f0;strokeColor=#555555;html=1;collapsible=0;swimlaneFillColor=#ffffff;" value="ActivityFieldValue" vertex="1">
+          <mxGeometry height="106" width="230" x="600" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="ActivityFieldValue.value_id" parent="e_ActivityFieldValue" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontStyle=1;fillColor=#fff2cc;" value="value_id  : PK" vertex="1">
+          <mxGeometry height="20" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ActivityFieldValue.activity_id" parent="e_ActivityFieldValue" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="activity_id  : FK&amp;nbsp;" vertex="1">
+          <mxGeometry height="20" width="230" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="ActivityFieldValue.field_id" parent="e_ActivityFieldValue" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="field_id  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="ActivityFieldValue.field_value" parent="e_ActivityFieldValue" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="field_value" vertex="1">
+          <mxGeometry height="20" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="e_Attendance" parent="1" style="swimlane;fontStyle=1;startSize=26;fillColor=#f0f0f0;strokeColor=#555555;html=1;collapsible=0;swimlaneFillColor=#ffffff;" value="Attendance" vertex="1">
+          <mxGeometry height="126" width="230" x="880" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="Attendance.attendance_id" parent="e_Attendance" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontStyle=1;fillColor=#fff2cc;" value="attendance_id  : PK" vertex="1">
+          <mxGeometry height="20" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Attendance.activity_id" parent="e_Attendance" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="activity_id  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="Attendance.user_id" parent="e_Attendance" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="user_id  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="Attendance.status" parent="e_Attendance" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="status" vertex="1">
+          <mxGeometry height="20" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="Attendance.responded_at" parent="e_Attendance" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="responded_at" vertex="1">
+          <mxGeometry height="20" width="230" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="e_Comment" parent="1" style="swimlane;fontStyle=1;startSize=26;fillColor=#f0f0f0;strokeColor=#555555;html=1;collapsible=0;swimlaneFillColor=#ffffff;" value="Comment" vertex="1">
+          <mxGeometry height="166" width="230" x="1160" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Comment.comment_id" parent="e_Comment" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontStyle=1;fillColor=#fff2cc;" value="comment_id  : PK" vertex="1">
+          <mxGeometry height="20" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Comment.activity_id" parent="e_Comment" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="activity_id  : FK&amp;nbsp;" vertex="1">
+          <mxGeometry height="20" width="230" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="Comment.user_id" parent="e_Comment" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="user_id  : FK&amp;nbsp;" vertex="1">
+          <mxGeometry height="20" width="230" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="Comment.content" parent="e_Comment" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="content" vertex="1">
+          <mxGeometry height="20" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="Comment.posted_at" parent="e_Comment" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="posted_at" vertex="1">
+          <mxGeometry height="20" width="230" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="Comment.status" parent="e_Comment" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="status" vertex="1">
+          <mxGeometry height="20" width="230" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="Comment.moderated_by" parent="e_Comment" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="moderated_by  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="e_Media" parent="1" style="swimlane;fontStyle=1;startSize=26;fillColor=#f0f0f0;strokeColor=#555555;html=1;collapsible=0;swimlaneFillColor=#ffffff;" value="Media" vertex="1">
+          <mxGeometry height="246" width="230" x="1160" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Media.media_id" parent="e_Media" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontStyle=1;fillColor=#fff2cc;" value="media_id  : PK" vertex="1">
+          <mxGeometry height="20" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Media.activity_id" parent="e_Media" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="activity_id  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="Media.uploaded_by" parent="e_Media" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="uploaded_by  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="Media.approved_by" parent="e_Media" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="approved_by  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="Media.media_type" parent="e_Media" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="media_type" vertex="1">
+          <mxGeometry height="20" width="230" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="Media.file_name" parent="e_Media" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="file_name" vertex="1">
+          <mxGeometry height="20" width="230" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="Media.file_path" parent="e_Media" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="file_path" vertex="1">
+          <mxGeometry height="20" width="230" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="Media.file_size" parent="e_Media" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="file_size" vertex="1">
+          <mxGeometry height="20" width="230" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="Media.caption" parent="e_Media" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="caption" vertex="1">
+          <mxGeometry height="20" width="230" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="Media.status" parent="e_Media" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="status" vertex="1">
+          <mxGeometry height="20" width="230" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="Media.uploaded_at" parent="e_Media" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="uploaded_at" vertex="1">
+          <mxGeometry height="20" width="230" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="e_Alert" parent="1" style="swimlane;fontStyle=1;startSize=26;fillColor=#f0f0f0;strokeColor=#555555;html=1;collapsible=0;swimlaneFillColor=#ffffff;" value="Alert" vertex="1">
+          <mxGeometry height="126" width="230" x="600" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="Alert.alert_id" parent="e_Alert" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontStyle=1;fillColor=#fff2cc;" value="alert_id  : PK" vertex="1">
+          <mxGeometry height="20" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Alert.activity_id" parent="e_Alert" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="activity_id  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="Alert.alert_type" parent="e_Alert" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="alert_type" vertex="1">
+          <mxGeometry height="20" width="230" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="Alert.message" parent="e_Alert" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="message" vertex="1">
+          <mxGeometry height="20" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="Alert.created_at" parent="e_Alert" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="created_at" vertex="1">
+          <mxGeometry height="20" width="230" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="e_AlertRecipient" parent="1" style="swimlane;fontStyle=1;startSize=26;fillColor=#f0f0f0;strokeColor=#555555;html=1;collapsible=0;swimlaneFillColor=#ffffff;" value="AlertRecipient" vertex="1">
+          <mxGeometry height="146" width="230" x="880" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="AlertRecipient.recipient_id" parent="e_AlertRecipient" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontStyle=1;fillColor=#fff2cc;" value="recipient_id  : PK" vertex="1">
+          <mxGeometry height="20" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="AlertRecipient.alert_id" parent="e_AlertRecipient" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="alert_id  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="AlertRecipient.user_id" parent="e_AlertRecipient" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="user_id  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="AlertRecipient.channel" parent="e_AlertRecipient" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="channel" vertex="1">
+          <mxGeometry height="20" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="AlertRecipient.is_read" parent="e_AlertRecipient" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="is_read" vertex="1">
+          <mxGeometry height="20" width="230" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="AlertRecipient.sent_at" parent="e_AlertRecipient" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="sent_at" vertex="1">
+          <mxGeometry height="20" width="230" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="e_Ranking" parent="1" style="swimlane;fontStyle=1;startSize=26;fillColor=#f0f0f0;strokeColor=#555555;html=1;collapsible=0;swimlaneFillColor=#ffffff;" value="Ranking" vertex="1">
+          <mxGeometry height="166" width="230" x="320" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="Ranking.ranking_id" parent="e_Ranking" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontStyle=1;fillColor=#fff2cc;" value="ranking_id  : PK" vertex="1">
+          <mxGeometry height="20" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Ranking.area_id" parent="e_Ranking" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fontColor=#1a4d8f;fillColor=#dae8fc;" value="area_id  : FK" vertex="1">
+          <mxGeometry height="20" width="230" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="Ranking.period" parent="e_Ranking" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="period" vertex="1">
+          <mxGeometry height="20" width="230" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="Ranking.completed_count" parent="e_Ranking" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="completed_count" vertex="1">
+          <mxGeometry height="20" width="230" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="Ranking.score" parent="e_Ranking" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="score" vertex="1">
+          <mxGeometry height="20" width="230" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="Ranking.rank_position" parent="e_Ranking" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="rank_position" vertex="1">
+          <mxGeometry height="20" width="230" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="Ranking.calculated_at" parent="e_Ranking" style="text;align=left;verticalAlign=middle;spacingLeft=8;whiteSpace=nowrap;overflow=hidden;rotatable=0;html=1;strokeColor=none;fillColor=none;" value="calculated_at" vertex="1">
+          <mxGeometry height="20" width="230" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="ed1" edge="1" parent="1" source="User.location_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="Location.location_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed2" edge="1" parent="1" source="Area.location_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="Location.location_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed3" edge="1" parent="1" source="Area.created_by" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="User.user_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed4" edge="1" parent="1" source="Membership.user_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="User.user_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed5" edge="1" parent="1" source="Membership.area_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="Area.area_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed6" edge="1" parent="1" source="Membership.role_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="Role.role_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed7" edge="1" parent="1" source="ActivityTypeField.type_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="ActivityType.type_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed8" edge="1" parent="1" source="Activity.area_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="Area.area_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed9" edge="1" parent="1" source="Activity.type_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="ActivityType.type_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed10" edge="1" parent="1" source="Activity.location_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="Location.location_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed11" edge="1" parent="1" source="Activity.created_by" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="User.user_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed12" edge="1" parent="1" source="ActivityFieldValue.activity_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="Activity.activity_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed13" edge="1" parent="1" source="ActivityFieldValue.field_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="ActivityTypeField.field_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed14" edge="1" parent="1" source="Attendance.activity_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="Activity.activity_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed15" edge="1" parent="1" source="Attendance.user_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="User.user_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed16" edge="1" parent="1" source="Comment.activity_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="Activity.activity_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed17" edge="1" parent="1" source="Comment.user_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="User.user_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed18" edge="1" parent="1" source="Comment.moderated_by" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="User.user_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed19" edge="1" parent="1" source="Media.activity_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="Activity.activity_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed20" edge="1" parent="1" source="Media.uploaded_by" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="User.user_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed21" edge="1" parent="1" source="Media.approved_by" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="User.user_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed22" edge="1" parent="1" source="Alert.activity_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="Activity.activity_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed23" edge="1" parent="1" source="AlertRecipient.alert_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="Alert.alert_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed24" edge="1" parent="1" source="AlertRecipient.user_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="User.user_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ed25" edge="1" parent="1" source="Ranking.area_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#666666;" target="Area.area_id">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
